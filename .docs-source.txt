@@ -1,3 +1,3 @@
 source: aon-co-jp/vps-backup
-commit: 0c610a32e53299eb3f00970933b3d1a9210c8a90
-updated: 2026-11-27T22:22:11Z
+commit: 3273fba3310b3362051d0f0c1b6f293ccf630214
+updated: 2026-11-28T18:46:21Z
