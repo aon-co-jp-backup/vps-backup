@@ -1,4 +1,4 @@
-# vps-curated-backup 20261130-034700
+# vps-curated-backup 20261201-034640
 
 plain      /etc/nginx/sites-enabled/aruaru.tokyo.conf
 plain      /etc/nginx/fastcgi.conf
@@ -38,9 +38,6 @@ plain      /etc/systemd/system/open-cosmo-web.service
 plain      /etc/systemd/system/RS-EC-web.service.d/30-ows-static.conf
 plain      /etc/systemd/system/vps-data-backup.service
 plain      /etc/systemd/system/ai-watchdog.service
-plain      /etc/systemd/system/open-english-demo.service.d/smtp.conf
-plain      /etc/systemd/system/open-english-demo.service.d/10-autorestart.conf
-plain      /etc/systemd/system/open-english-demo.service.d/30-serverroot.conf
 ENCRYPTED  /etc/systemd/system/aruaru-db-web.service.before-envfile-202611181429
 plain      /etc/systemd/system/make-disk-web.service.d/30-ows-static.conf
 plain      /etc/systemd/system/maid-cafe-se-web.service.d/30-ows-static.conf
@@ -49,6 +46,7 @@ plain      /etc/systemd/system/aon-tokyo-server.service.d/hidden.conf
 plain      /etc/systemd/system/aruaru-search.service.d/10-autorestart.conf
 plain      /etc/systemd/system/aruaru-search.service.d/archive.conf
 plain      /etc/systemd/system/aruaru-llm.service.d/10-autorestart.conf
+plain      /etc/systemd/system/aruaru-llm.service.d/60-knowledge-source.conf
 plain      /etc/systemd/system/aruaru-llm.service.d/30-translate.conf
 plain      /etc/systemd/system/aruaru-llm.service.d/50-lowmem.conf
 plain      /etc/systemd/system/aruaru-llm.service.d/aruaru-search.conf
@@ -58,7 +56,9 @@ plain      /etc/systemd/system/aruaru-jobs.service.d/10-autorestart.conf
 plain      /etc/systemd/system/aruaru.tokyo.service.d/10-autorestart.conf
 plain      /etc/systemd/system/aruaru.tokyo.service.d/tokoro.conf
 plain      /etc/systemd/system/apache2.service
-plain      /etc/systemd/system/open-english.service
+plain      /etc/systemd/system/maid-cafe-tokyo-demo.service.d/smtp.conf
+plain      /etc/systemd/system/maid-cafe-tokyo-demo.service.d/10-autorestart.conf
+plain      /etc/systemd/system/maid-cafe-tokyo-demo.service.d/30-serverroot.conf
 plain      /etc/systemd/system/rs-ec.service.d/10-autorestart.conf
 ENCRYPTED  /etc/systemd/system/rs-ec.service.d/20-smtp.conf
 plain      /etc/systemd/system/httpd.service.d/php-fpm.conf
@@ -81,10 +81,6 @@ plain      /etc/systemd/system/fbi-tokyo.service
 ENCRYPTED  /etc/systemd/system/open-easy-web.service
 plain      /etc/systemd/system/open-cosmo-web.service.d/30-ows-static.conf
 plain      /etc/systemd/system/360-speaker-web.service.d/30-ows-static.conf
-plain      /etc/systemd/system/open-english.service.d/10-autorestart.conf
-plain      /etc/systemd/system/open-english.service.d/moved.conf
-plain      /etc/systemd/system/open-english.service.d/server-root.conf
-plain      /etc/systemd/system/open-english.service.d/kokoro.conf
 plain      /etc/systemd/system/open-cg-cad-demo.service
 plain      /etc/systemd/system/open-cg-cad.service
 plain      /etc/systemd/system/nasa-tokyo.service
@@ -94,12 +90,17 @@ plain      /etc/systemd/system/open-cuda-web.service
 plain      /etc/systemd/system/open-redmine.service.d/10-autorestart.conf
 ENCRYPTED  /etc/systemd/system/open-redmine.service.d/webhook-secret.conf
 plain      /etc/systemd/system/aruaru-realdata-db.service
+plain      /etc/systemd/system/maid-cafe-tokyo-autoupdate.service
 plain      /etc/systemd/system/aruaru-realdata-db.service.d/10-autorestart.conf
 plain      /etc/systemd/system/rs-sync.service.d/10-autorestart.conf
 plain      /etc/systemd/system/open-runo-aruaru-db.service.before-fix
 plain      /etc/systemd/system/rs-guard.service.d/10-autorestart.conf
 plain      /etc/systemd/system/aruaru-db-web.service.d/10-autorestart.conf
 plain      /etc/systemd/system/aruaru-db-web.service.d/base-path.conf
+plain      /etc/systemd/system/maid-cafe-tokyo.service.d/10-autorestart.conf
+plain      /etc/systemd/system/maid-cafe-tokyo.service.d/moved.conf
+plain      /etc/systemd/system/maid-cafe-tokyo.service.d/server-root.conf
+plain      /etc/systemd/system/maid-cafe-tokyo.service.d/kokoro.conf
 plain      /etc/systemd/system/aruaru-translate.service
 plain      /etc/systemd/system/open-cuda-web.service.d/30-ows-static.conf
 plain      /etc/systemd/system/open-cg-cad.service.d/10-autorestart.conf
@@ -121,6 +122,7 @@ plain      /etc/systemd/system/realdata-pro.service.d/10-autorestart.conf
 plain      /etc/systemd/system/realdata-pro.service.d/archive.conf
 ENCRYPTED  /etc/systemd/system/version-control.service
 plain      /etc/systemd/system/daily-news-collect.service
+plain      /etc/systemd/system/maid-cafe-tokyo-demo.service
 plain      /etc/systemd/system/github-limits-check.service
 plain      /etc/systemd/system/maid-cafe-download.service
 plain      /etc/systemd/system/open-upstream-watch.service
@@ -137,9 +139,9 @@ plain      /etc/systemd/system/audiocafe-cron-php.service.d/20-rust-lady.conf
 plain      /etc/systemd/system/360-speaker-web.service
 plain      /etc/systemd/system/aruaru-runo-db.service
 plain      /etc/systemd/system/maid-news-archive.timer
-plain      /etc/systemd/system/open-english-demo.service
 plain      /etc/systemd/system/e-gov-server.service.d/10-autorestart.conf
 plain      /etc/systemd/system/rs-sync-demo.service.d/10-autorestart.conf
+plain      /etc/systemd/system/maid-cafe-tokyo-autoupdate.timer
 plain      /etc/systemd/system/open-media-web.service.d/30-ows-static.conf
 plain      /etc/systemd/system/audiocafe-cron-php.service
 plain      /etc/systemd/system/open-cg-cad-demo.service.d/10-autorestart.conf
@@ -155,10 +157,10 @@ plain      /etc/systemd/system/open-runo-gateway.service
 plain      /etc/systemd/system/news-archive-push.service
 plain      /etc/systemd/system/make-disk-web.service
 plain      /etc/systemd/system/rpoem-web.service.d/30-ows-static.conf
-plain      /etc/systemd/system/open-english-autoupdate.service
 plain      /etc/systemd/system/open-easy-web-web.service.d/30-ows-static.conf
 plain      /etc/systemd/system/RS-Red-web.service
 ENCRYPTED  /etc/systemd/system/open-easy-web.service.d/admin-token.conf
+plain      /etc/systemd/system/maid-cafe-tokyo.service
 plain      /etc/systemd/system/open-easy-web-web.service
 plain      /etc/systemd/system/open-raid-z-web.service.d/10-autorestart.conf
 plain      /etc/systemd/system/open-raid-z-web.service.d/base-path.conf
@@ -210,7 +212,6 @@ plain      /etc/systemd/system/aruaru-IME-web.service.d/30-ows-static.conf
 plain      /etc/systemd/system/audiocafe-php-legacy.service
 plain      /etc/systemd/system/easy-web-intros-web.service
 plain      /etc/systemd/system/open-cpu-web.service.d/30-ows-static.conf
-plain      /etc/systemd/system/open-english-autoupdate.timer
 plain      /etc/systemd/system/aruaru-llm-web.service.d/30-ows-static.conf
 plain      /etc/systemd/system/realdata-pro.service
 plain      /etc/systemd/system/RS-Ops-web.service
@@ -276,6 +277,7 @@ f38b649fe10559a447f9f39a401d4ff6e704de56d6a4acc453a244381208857a  ./config/syste
 28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/aruaru-llm.service.d/10-autorestart.conf
 306bfbf105ddbe73205ba61d94fd9500af80b5a91ac2e3317bafcc04ffc6bf97  ./config/systemd/aruaru-llm.service.d/30-translate.conf
 1cc7b5c00715f8d6d565137a65237589bad7fc3045c68efc4d41972a6c31c6d6  ./config/systemd/aruaru-llm.service.d/50-lowmem.conf
+988277cb589d8be276c7f9bed9cd8ea933342e7e4c105835a30a5180bf6c0528  ./config/systemd/aruaru-llm.service.d/60-knowledge-source.conf
 f6e049fcc634cb7c4c8903da63946afd35379ca840f572a17b95a151448f29a9  ./config/systemd/aruaru-llm.service.d/aruaru-search.conf
 cf97dfb2b15c66f7a700319fb8ef4ef6a62c8f4bb2f4e8aac461c57bcfe7c040  ./config/systemd/aruaru-llm.service.d/ocr.conf
 ab9dd568fdaab1dad0bfc783c55468d62adaba6f615268f87873f3d39f6b7454  ./config/systemd/aruaru-llm-web.service
@@ -283,7 +285,7 @@ ab9dd568fdaab1dad0bfc783c55468d62adaba6f615268f87873f3d39f6b7454  ./config/syste
 28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/aruaru-main-db.service.d/10-autorestart.conf
 a17f93fdeb99aea3bb443618e7f2def09dda611bb2de4aebe66bb04c9a08b7b5  ./config/systemd/aruaru-pro-db.service
 cbd888111e768478b1435e79f4b5e7034e012c8a4e171c39d40c8fc4f9110459  ./config/systemd/aruaru-pro.service
-9abfadddbcc6a47a580aef4cfee02f377ce764e3da5869d047bb53b1f0e41478  ./config/systemd/aruaru-realdata-db.service
+c6f8c47d9e7f729e55974a8967bb5dbdc535e370d3f1ef1db6b6405c3539aeee  ./config/systemd/aruaru-realdata-db.service
 28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/aruaru-realdata-db.service.d/10-autorestart.conf
 12f292f0a4a2ab7f36909f83927fa21fa5953044cd9a6b7af33d3c4b4015090a  ./config/systemd/aruaru-runo-db.service
 28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/aruaru-runo-db.service.d/10-autorestart.conf
@@ -316,13 +318,13 @@ e2ca3498ce3659507144d9f0b3bc1c36dbfc33d68f8be432f1988a10b77834b1  ./config/syste
 fa44eb309904f65f5e78c045ae617ee702e5edebf5a2a5fc7ab751d7c8c82b64  ./config/systemd/e-gov-server.service
 28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/e-gov-server.service.d/10-autorestart.conf
 b8737c5be2e0770e93019f60a8544ad8ff0fce54784f6ed0a29a5c19e01c870e  ./config/systemd/fbi-tokyo.service
-c0a62dc36b7816d63e70fda8126e16b5f48fbc7d8921146fce3615a0e0461cff  ./config/systemd/github-limits-check.service
+1ebd080101532cf5d271dfd7b9598c8658cadb8992ba590359b5a43956a1c6b1  ./config/systemd/github-limits-check.service
 53319b6b8898c694d9603b5eed781c87c4712aebd014af78c39cffc42f25a800  ./config/systemd/github-limits-check.timer
 846297e91ba02bd0e29b6635eeddcca01a7ad4faf5a8f27113543804331d0328  ./config/systemd/httpd.service.d/php-fpm.conf
 3c73bb06b9ad3dba812b1c0cae823cf9e2574797c1374ab98319c7fb79087c3c  ./config/systemd/icpo-tokyo.service
 8855dd01373ffcbc733018cafca92a517d3a9206dee0af50c2a852cdc46776ce  ./config/systemd/karu-tokyo-server.service
 28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/karu-tokyo-server.service.d/10-autorestart.conf
-02f51664bf006c218a068127ec58a42913956a04432558dd133e63ac7d3ac843  ./config/systemd/knowledge-sync-push.service
+72f6b18d0c4fc796116c6f4546e05a3d5424693173ad40dd2b49e1d0a0b58cda  ./config/systemd/knowledge-sync-push.service
 6d9264b543e47dca20182fb03115343fa2e66d398351fc7c3c585932a005a283  ./config/systemd/knowledge-sync-push.timer
 94180b654fd9714fe597f75df291930e8e32b408d1e4f4ed13758636f1e98746  ./config/systemd/maid-cafe-download.service
 28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/maid-cafe-download.service.d/10-autorestart.conf
@@ -331,12 +333,23 @@ e0aa7ed957e872e4558c2edbf1591928c058bbb4addc5d34e86d1c6e873d06b2  ./config/syste
 2099304aac9f90c86d22c18232a97d64ffabcc2613e9d6a27a2206b8de934a43  ./config/systemd/maid-cafe-programming-school-web.service.d/30-ows-static.conf
 d8b6261dfa6a2d8385317bd3078155fc9b3c49799a23ce4d2fd29907b5cf146f  ./config/systemd/maid-cafe-se-web.service
 e0333968e4c37def6d31c4bd6163bdd84a2806b374d0f9967085d6492130614b  ./config/systemd/maid-cafe-se-web.service.d/30-ows-static.conf
-6445535a94b5d8547f8336da2a94713766251c32b06d85a92a8139f6ed595f64  ./config/systemd/maid-news-archive.service
+7e35a7010e9770e2e3da7a7bfc36c432862b7eba86ac55905dcf872b09e147b0  ./config/systemd/maid-cafe-tokyo-autoupdate.service
+063fe6bbd29301b11efe047c960bf5bb5020b2318773ac38d22d8f0e1011356c  ./config/systemd/maid-cafe-tokyo-autoupdate.timer
+c111b4aaa988e15310c6b3c0d8a2e571a6f231dc978ed4613a6499731590f0b1  ./config/systemd/maid-cafe-tokyo-demo.service
+28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/maid-cafe-tokyo-demo.service.d/10-autorestart.conf
+8092c1b9cb1f53568e8c8fe3d19ddb2791e04e7780ada79ed08593e09cdde2cd  ./config/systemd/maid-cafe-tokyo-demo.service.d/30-serverroot.conf
+8160b77220a828c3111f99a61c628a67031122a3737a10588a7c3e16a37646cc  ./config/systemd/maid-cafe-tokyo-demo.service.d/smtp.conf
+a7871227deb9d35ff31618073dcac3f31455830ca1e29fbd3f7cc39574709554  ./config/systemd/maid-cafe-tokyo.service
+28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/maid-cafe-tokyo.service.d/10-autorestart.conf
+c61547517405e861c16f5aaa574e8ca24365f36d91ca69742b41f40ef3813e84  ./config/systemd/maid-cafe-tokyo.service.d/kokoro.conf
+4a182b42f9b011ced36e2de94bff36509c8caed950ecb33befd0ec56277e6d94  ./config/systemd/maid-cafe-tokyo.service.d/moved.conf
+8092c1b9cb1f53568e8c8fe3d19ddb2791e04e7780ada79ed08593e09cdde2cd  ./config/systemd/maid-cafe-tokyo.service.d/server-root.conf
+9a68449d6292be87ddae6b70f845ab1463bff01561dbb216e9f046f591f98487  ./config/systemd/maid-news-archive.service
 f209b99ae0247ccccea238e61a92909376001899d53c282988e4340db10d2a8d  ./config/systemd/maid-news-archive.timer
 60c02b48ce1323393ea2f454cf968e0f46b7dfbdc8f65ecacfe59bb650cec084  ./config/systemd/make-disk-web.service
 29e4ba1436713b6dd9296b3cccd0afb7f4a32ecf2e3d36f9eb918627be896171  ./config/systemd/make-disk-web.service.d/30-ows-static.conf
 c815fa66cc84c82a40a522627316a1e6cce9389ccfd90ddfc9849979e78f6d5f  ./config/systemd/nasa-tokyo.service
-a8c1c803ec123069a1dcdcb49fcef1104db6e0da6074b831b8967ed6b4af9240  ./config/systemd/news-archive-push.service
+4ef34c13109686dfec673eaf582480563e8ca9539fb469921dc9d35ee31c0127  ./config/systemd/news-archive-push.service
 9ba4a582ef973daafc6449365cbfd91e7a25dcbac3412d41f16efd01a4a9e4b5  ./config/systemd/news-archive-push.timer
 846297e91ba02bd0e29b6635eeddcca01a7ad4faf5a8f27113543804331d0328  ./config/systemd/nginx.service.d/php-fpm.conf
 178fdb7eb1584686c0bfce1f7ee11b9a967f8c81d07a07dd64035c32495813c8  ./config/systemd/open-backup-web.service
@@ -354,17 +367,6 @@ b6550cf944374f2238d70b8bdccb082335388d4fbf91e24c367245bb1f17f1d5  ./config/syste
 c376a418e2dab99a1d63f4f2238dd257dbcd2111a3523fd3746feaf9beb7d311  ./config/systemd/open-cuda-web.service.d/30-ows-static.conf
 f204b270cb8e62fd61d3a1c01afd6285390ca4ed906c50d961fbccd74a73bdc3  ./config/systemd/open-easy-web-web.service
 e91c819d870491ec5b266c6f3c6e7d83248bae010e5a3b0226de7527194e3a3b  ./config/systemd/open-easy-web-web.service.d/30-ows-static.conf
-333a7ea26198062f336cef8f2795b225eabe3b5a28436024a8b55cf4714171e7  ./config/systemd/open-english-autoupdate.service
-730b7983ffa1a62d8691edf53506cc6b1d841fd4948656915395f92e93bd3588  ./config/systemd/open-english-autoupdate.timer
-7bc54a231b394ec4e92986798ca019d8bc2906bc54f22ee8ce5d485a4fd39c6f  ./config/systemd/open-english-demo.service
-28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/open-english-demo.service.d/10-autorestart.conf
-703f6d0e9f7686455a44dea266f67e3c3f1b6d30b8919cda6a53032be8cd2a9f  ./config/systemd/open-english-demo.service.d/30-serverroot.conf
-f3d5fd05e38607ea0083e14e518e6be04d5d42738a49f077a19d5275cf1c43de  ./config/systemd/open-english-demo.service.d/smtp.conf
-c7292b7d43c83fe68c20c01809d2d2756705fef31da7dea16ba2f56986756ebb  ./config/systemd/open-english.service
-28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/open-english.service.d/10-autorestart.conf
-c61547517405e861c16f5aaa574e8ca24365f36d91ca69742b41f40ef3813e84  ./config/systemd/open-english.service.d/kokoro.conf
-4a182b42f9b011ced36e2de94bff36509c8caed950ecb33befd0ec56277e6d94  ./config/systemd/open-english.service.d/moved.conf
-703f6d0e9f7686455a44dea266f67e3c3f1b6d30b8919cda6a53032be8cd2a9f  ./config/systemd/open-english.service.d/server-root.conf
 28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/open-gitea.service.d/10-autorestart.conf
 e9d09f01fd44c4a24f13236f39feeba007ddfc1a872f9295a54bc7540d5a2136  ./config/systemd/open-gitea-web.service
 36c3d86f5867a8afb6e8b8f0dcc7b8dd251cc36710b398df44861327d5c2d94b  ./config/systemd/open-gitea-web.service.d/30-ows-static.conf
@@ -391,7 +393,7 @@ ef4a7d5e2492b6622c09e67fb766041d1220c75ebf9f63cab7b515b7c3d964f4  ./config/syste
 0ef7018d4b60dd7448b26665de1cb664ee0f4657969d5d4343bc058ea6a925f7  ./config/systemd/pl2pl-web.service
 fe380a2f5d20969260e0fbf8198b3074cbdffd723728da3b896cc430d5cb9be1  ./config/systemd/pl2pl-web.service.d/30-ows-static.conf
 28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/postgresql.service.d/10-autorestart.conf
-3c01c072cc7658a5848436ab9c2d02e9f1d6ac1cd5fa237f0111471d93db0c9a  ./config/systemd/realdata-pro.service
+0dc39beac18715fa1264fa3e988032e447e9af149141bd09d8ad14f96f37e8a2  ./config/systemd/realdata-pro.service
 28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/realdata-pro.service.d/10-autorestart.conf
 9be4f1681796a98a836ece832ebeb81986c7b6363a759b56bd20692d5063d1e7  ./config/systemd/realdata-pro.service.d/archive.conf
 aabd1bd9f8fba5bfd2393ab933b21091c9a47bb66ab9d40d701ebe3ea2eeb243  ./config/systemd/rpoem-web.service
@@ -423,4 +425,4 @@ a93725fd22b2ef21e792408ca9db454511fbadd79c9bb28535d97fbf9a189e5e  ./config/syste
 10e7601b026863eb0f0de360758dff42af0bd36c338ded56e707ed32f2ce32e2  ./config/systemd/vps-data-backup.timer
 6a446851f58cc3d724e4ae83d13a485b581e51d80befe2ed496fb3c692936e6d  ./config/systemd/vps-tidy.service
 b67f35610d22b6e487b1052910d3db092f70257beda52e455700f6f0e541e480  ./config/systemd/vps-tidy.timer
-434c60ac7b8cf3f8e6118a754137759fc0320b2b47129986b09c88afad787074  ./db-schema/aruaru.schema.sql
+0d1ec0abf0de07084d2fd100c8e88b3a5cead74036217758e47d65af53e369dc  ./db-schema/aruaru.schema.sql
