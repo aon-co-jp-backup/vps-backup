@@ -1,4 +1,4 @@
-# vps-curated-backup 20261201-034640
+# vps-curated-backup 20261202-034550
 
 plain      /etc/nginx/sites-enabled/aruaru.tokyo.conf
 plain      /etc/nginx/fastcgi.conf
@@ -311,9 +311,9 @@ e85faac13d403063981722a8d7740845c4e9faa11ef64b14d9ad7ea3cdd5a0fc  ./config/syste
 f686785ea6d35b87e6b29f06451b70169c2c699471de85df0e27a10af080f645  ./config/systemd/daily-news-collect.timer
 89c9021fc22c51d3ec736d7af292a02b16d425296a9b7fa5127c4707ab7b9a92  ./config/systemd/diet-crawl.service
 f0a0f5a00ff78f16f76c5d21dd404f8055543bcf4ebb0039405a2b92fdea4e84  ./config/systemd/diet-crawl.timer
-b9211b725c44d21a6578883c640e1b00d3c74c52656424fd16e29a813ea89406  ./config/systemd/easy-web-intros-refresh.service
+46d74f055aed47447a75116b83583a0648a36c8d6de4e6965d3f7d5c66c80463  ./config/systemd/easy-web-intros-refresh.service
 fefd751f85e7faf2642abefcd792666acd200ca4dc8f6eaf8f3e00c143f1543c  ./config/systemd/easy-web-intros-refresh.timer
-1da5f77e65856c8e1244b5d0e267660e21118897ae5470a711b42f1fdb6398fc  ./config/systemd/easy-web-intros-web.service
+35d3d1f6a854b67e8b82bd10a7c11e651ac15aa5e8bece35a0f851f3e9f0b464  ./config/systemd/easy-web-intros-web.service
 e2ca3498ce3659507144d9f0b3bc1c36dbfc33d68f8be432f1988a10b77834b1  ./config/systemd/easy-web-intros-web.service.d/30-ows-static.conf
 fa44eb309904f65f5e78c045ae617ee702e5edebf5a2a5fc7ab751d7c8c82b64  ./config/systemd/e-gov-server.service
 28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/e-gov-server.service.d/10-autorestart.conf
@@ -425,4 +425,4 @@ a93725fd22b2ef21e792408ca9db454511fbadd79c9bb28535d97fbf9a189e5e  ./config/syste
 10e7601b026863eb0f0de360758dff42af0bd36c338ded56e707ed32f2ce32e2  ./config/systemd/vps-data-backup.timer
 6a446851f58cc3d724e4ae83d13a485b581e51d80befe2ed496fb3c692936e6d  ./config/systemd/vps-tidy.service
 b67f35610d22b6e487b1052910d3db092f70257beda52e455700f6f0e541e480  ./config/systemd/vps-tidy.timer
-0d1ec0abf0de07084d2fd100c8e88b3a5cead74036217758e47d65af53e369dc  ./db-schema/aruaru.schema.sql
+bcec9a167eab0095f263f5f731059c45e004b0d49e872c09dd22a8bab6e0e4cf  ./db-schema/aruaru.schema.sql
