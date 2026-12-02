@@ -1,4 +1,4 @@
-# vps-curated-backup 20261202-034550
+# vps-curated-backup 20261203-034605
 
 plain      /etc/nginx/sites-enabled/aruaru.tokyo.conf
 plain      /etc/nginx/fastcgi.conf
@@ -59,6 +59,7 @@ plain      /etc/systemd/system/apache2.service
 plain      /etc/systemd/system/maid-cafe-tokyo-demo.service.d/smtp.conf
 plain      /etc/systemd/system/maid-cafe-tokyo-demo.service.d/10-autorestart.conf
 plain      /etc/systemd/system/maid-cafe-tokyo-demo.service.d/30-serverroot.conf
+plain      /etc/systemd/system/nevico-cert-wait.service
 plain      /etc/systemd/system/rs-ec.service.d/10-autorestart.conf
 ENCRYPTED  /etc/systemd/system/rs-ec.service.d/20-smtp.conf
 plain      /etc/systemd/system/httpd.service.d/php-fpm.conf
@@ -200,6 +201,7 @@ plain      /etc/systemd/system/open-gitea.service.d/10-autorestart.conf
 ENCRYPTED  /etc/systemd/system/rs-ops.service
 plain      /etc/systemd/system/knowledge-sync-push.timer
 plain      /etc/systemd/system/audiocafe-cron-rust.service
+plain      /etc/systemd/system/nevico-cert-wait.timer
 plain      /etc/systemd/system/maid-cafe-programming-school-web.service
 plain      /etc/systemd/system/pdf-r2l-rs-web.service
 ENCRYPTED  /etc/systemd/system/rs-ec.service
@@ -349,6 +351,8 @@ f209b99ae0247ccccea238e61a92909376001899d53c282988e4340db10d2a8d  ./config/syste
 60c02b48ce1323393ea2f454cf968e0f46b7dfbdc8f65ecacfe59bb650cec084  ./config/systemd/make-disk-web.service
 29e4ba1436713b6dd9296b3cccd0afb7f4a32ecf2e3d36f9eb918627be896171  ./config/systemd/make-disk-web.service.d/30-ows-static.conf
 c815fa66cc84c82a40a522627316a1e6cce9389ccfd90ddfc9849979e78f6d5f  ./config/systemd/nasa-tokyo.service
+e9cce7bd86899eb55f4760fba1f7b4e489caa6184fe0ddba5bdd9175bd560d78  ./config/systemd/nevico-cert-wait.service
+b873ebf1ef23b335e5a0e68d12d4d7faa80d7b0fe9249ff8d294e9f289ab0815  ./config/systemd/nevico-cert-wait.timer
 4ef34c13109686dfec673eaf582480563e8ca9539fb469921dc9d35ee31c0127  ./config/systemd/news-archive-push.service
 9ba4a582ef973daafc6449365cbfd91e7a25dcbac3412d41f16efd01a4a9e4b5  ./config/systemd/news-archive-push.timer
 846297e91ba02bd0e29b6635eeddcca01a7ad4faf5a8f27113543804331d0328  ./config/systemd/nginx.service.d/php-fpm.conf
@@ -425,4 +429,4 @@ a93725fd22b2ef21e792408ca9db454511fbadd79c9bb28535d97fbf9a189e5e  ./config/syste
 10e7601b026863eb0f0de360758dff42af0bd36c338ded56e707ed32f2ce32e2  ./config/systemd/vps-data-backup.timer
 6a446851f58cc3d724e4ae83d13a485b581e51d80befe2ed496fb3c692936e6d  ./config/systemd/vps-tidy.service
 b67f35610d22b6e487b1052910d3db092f70257beda52e455700f6f0e541e480  ./config/systemd/vps-tidy.timer
-bcec9a167eab0095f263f5f731059c45e004b0d49e872c09dd22a8bab6e0e4cf  ./db-schema/aruaru.schema.sql
+ad22741d034fdde24fb7f34d39c05b01f7669b386fd3822c91a10ee129fc3080  ./db-schema/aruaru.schema.sql
