@@ -1,4 +1,4 @@
-# vps-curated-backup 20261207-034642
+# vps-curated-backup 20261208-034509
 
 plain      /etc/nginx/sites-enabled/aruaru.tokyo.conf
 plain      /etc/nginx/fastcgi.conf
@@ -431,4 +431,4 @@ a93725fd22b2ef21e792408ca9db454511fbadd79c9bb28535d97fbf9a189e5e  ./config/syste
 10e7601b026863eb0f0de360758dff42af0bd36c338ded56e707ed32f2ce32e2  ./config/systemd/vps-data-backup.timer
 6a446851f58cc3d724e4ae83d13a485b581e51d80befe2ed496fb3c692936e6d  ./config/systemd/vps-tidy.service
 b67f35610d22b6e487b1052910d3db092f70257beda52e455700f6f0e541e480  ./config/systemd/vps-tidy.timer
-aec4ec792bd0388a4ed1415887d70c75a5e9cc6b4842ce02d3137a162825962f  ./db-schema/aruaru.schema.sql
+b1831ce3eefa5357024516b9bdc8cadcec969a4881b8515aac06f7cb893e10cd  ./db-schema/aruaru.schema.sql
