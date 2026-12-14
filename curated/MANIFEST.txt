@@ -1,4 +1,4 @@
-# vps-curated-backup 20261214-034544
+# vps-curated-backup 20261215-034544
 
 plain      /etc/nginx/sites-enabled/aruaru.tokyo.conf
 plain      /etc/nginx/fastcgi.conf
@@ -121,6 +121,7 @@ plain      /etc/systemd/system/version-control.timer
 plain      /etc/systemd/system/open-kagaku.service
 plain      /etc/systemd/system/realdata-pro.service.d/10-autorestart.conf
 plain      /etc/systemd/system/realdata-pro.service.d/archive.conf
+plain      /etc/systemd/system/aruaru-ime-demand.service
 ENCRYPTED  /etc/systemd/system/version-control.service
 plain      /etc/systemd/system/daily-news-collect.service
 plain      /etc/systemd/system/maid-cafe-tokyo-demo.service
@@ -271,6 +272,7 @@ bae35556a99c07765b576f6eda47c9fd770035a8971c783aa31efb21b34067a7  ./config/syste
 6d31f8cbbb3ccb8d96ccf42ad92077e6ddab5d3058191c0c8410e91c5297eca9  ./config/systemd/apache2.service
 28cfd3e3920635387cc4eacd0a5802423262a7d43c743c8223957e3d0d5a2bd9  ./config/systemd/aruaru-db-web.service.d/10-autorestart.conf
 5efa707a133895978a2702986628844f78372b216063c8289d934c056c2a98e2  ./config/systemd/aruaru-db-web.service.d/base-path.conf
+b184f0bcc2e882cc4b7a0e0a95c96b670b04395ab105c59b81306bd436233ae3  ./config/systemd/aruaru-ime-demand.service
 f38b649fe10559a447f9f39a401d4ff6e704de56d6a4acc453a244381208857a  ./config/systemd/aruaru-ime-server.service
 286308b430b89ea02ee8e31349d26bb9c4e648a5bc7acedc83432e606f817001  ./config/systemd/aruaru-IME-web.service
 7ff83e9bf632b2247610922761e0f52dee683d7b0b20c781168ce5f8632e5012  ./config/systemd/aruaru-IME-web.service.d/30-ows-static.conf
@@ -431,4 +433,4 @@ a93725fd22b2ef21e792408ca9db454511fbadd79c9bb28535d97fbf9a189e5e  ./config/syste
 10e7601b026863eb0f0de360758dff42af0bd36c338ded56e707ed32f2ce32e2  ./config/systemd/vps-data-backup.timer
 6a446851f58cc3d724e4ae83d13a485b581e51d80befe2ed496fb3c692936e6d  ./config/systemd/vps-tidy.service
 b67f35610d22b6e487b1052910d3db092f70257beda52e455700f6f0e541e480  ./config/systemd/vps-tidy.timer
-5749962bf421654cef9b5d2c65b20e97911f34c307d61f92258dd0797fe1b835  ./db-schema/aruaru.schema.sql
+f63344f0f3973c79249b2d13a28d8d82f27f57afdd78c98c4991e2caeec5df78  ./db-schema/aruaru.schema.sql
